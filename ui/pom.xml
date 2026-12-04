@@ -87,6 +87,12 @@
       <artifactId>xwiki-platform-mail-send-storage</artifactId>
       <version>${platform.version}</version>
       <scope>runtime</scope>
+      <!-- Optional to work around https://jira.xwiki.org/browse/XWIKI-26231:
+           xwiki-platform-mail-send-storage is supposed to be a feature of xwiki-platform-legacy-mail-send-storage
+           but isn't, which makes offline installs fail.
+           Please remove when updating to a parent which has a fix for XWIKI-26231.
+      -->
+      <optional>true</optional>
     </dependency>
     <dependency>
       <groupId>org.xwiki.platform</groupId>
